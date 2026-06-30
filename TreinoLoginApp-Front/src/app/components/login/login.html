@@ -1,0 +1,8 @@
+<div style="margin: 50px;">
+  <h2>Login</h2>
+  <input [(ngModel)]="usuario" placeholder="Usuário" /><br><br>
+  <input type="password" [(ngModel)]="senha" placeholder="Senha" /><br><br>
+  <button (click)="executarLogin()">Entrar</button>
+  <p></p>
+  <a routerLink="/usuarios">Incluir Novo Usuário</a>
+</div>

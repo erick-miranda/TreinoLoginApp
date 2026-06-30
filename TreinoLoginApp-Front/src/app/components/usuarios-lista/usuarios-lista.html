@@ -1,0 +1,36 @@
+<h2>Registros Cadastrados</h2>
+
+<button routerLink="/usuarios/novo">
+  Novo Usuário
+</button>
+
+<p></p>
+
+<table border="1" cellpadding="8">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Login</th>
+      <!--<th>Senha</th>-->
+      <th>Nome Completo</th>
+      <th>Email</th>
+      <th>Acessos</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let usuario of usuarios">
+      <td>{{ usuario.id }}</td>
+      <td>{{ usuario.login }}</td>
+      <!--<td>{{ usuario.senha }}</td>-->
+      <td>{{ usuario.nomeCompleto }}</td>
+      <td>{{ usuario.email }}</td>
+      <td>{{ usuario.acessos }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+<br>
+
+<a routerLink="/login">Voltar para Login</a>

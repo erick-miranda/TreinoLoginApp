@@ -1,0 +1,26 @@
+<h2>Novo Usuário</h2>
+
+<form [formGroup]="form" (ngSubmit)="salvar()">
+  <label>Login </label>
+  <input type="text" formControlName="login">
+
+  <p></p>
+  <label>Senha </label>
+  <input type="password" formControlName="senha">
+
+  <p></p>
+  <label>Nome Completo </label>
+  <input type="text" formControlName="nomeCompleto">
+
+  <p></p>
+  <label>E-mail </label>
+  <input type="email" formControlName="email">
+
+  <p></p>
+  <p></p>
+  <p></p>
+  <button type="submit">Cadastrar</button>
+</form>
+
+<p></p>
+<a routerLink="/usuarios">Voltar para Lista</a>

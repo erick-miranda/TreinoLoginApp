@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="TreinoLoginApp-Front/TreinoLoginApp-Front.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TreinoLoginApp.API/TreinoLoginApp.API.csproj" />
+</Solution>
